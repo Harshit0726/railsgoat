@@ -11,6 +11,7 @@ Railsgoat::Application.routes.draw do
   post "password_resets" => "password_resets#reset_password"
 
   get "dashboard/doc" => "dashboard#doc"
+  get "exports/work_info" => "exports#work_info"
 
   resources :sessions
 
